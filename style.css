@@ -1,0 +1,128 @@
+.paz
+{
+	font-size: 10px;
+	font-family:Time New Roman;
+	background-color:gray;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	border:  4px white solid;
+	padding:20px;
+	margin:20px;
+		/*text-shadow: 2px 2px 4px black;*/
+	/*box-shadow: 6px 6px 6px white ;*/
+}
+.forme
+{
+
+	background-color:white;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	
+}
+.tab
+{
+
+	background-color:white ;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+
+
+}
+.pazeuh
+{
+
+	background-color:white;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	
+}
+.foir
+{
+
+	background-color:white;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	
+}
+.informa
+{
+     border:  15px gray dotted;
+	background-color:white;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	color:black
+}
+body{
+	font-family:Time New Roman;
+	background-color:rgb(178, 213, 88);
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	color:black;
+	font-size:30px;
+	margin:50px
+}
+.flottant
+{
+	float:left;
+	
+}
+.flotte
+{
+	float:right;
+}
+h3
+{
+	color:white;
+	font-family:Areal;
+	font-size:45px;
+}
+.fam
+{
+
+	background-color: rgb(75,114,109);
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+	
+}
+
+h2
+{
+	color:white;
+	font-size:40px;
+}
+.flott
+{
+	float:left;
+}
+.flot
+{
+	float:right;
+	
+}
+.flo
+{
+	float:left;
+	
+}
+
+h5
+{
+text-align: right;
+color:white;
+font-size:39px;
+}
+.class
+{
+background-color: rgb(75,114,109);
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+}	
+p
+{
+	font-family:Time New Roman; 
+	background-color:blue;
+	/*background-image: url("jpg/loupe.jpg");*/
+	background-attachment:fixed;
+}
+
+
